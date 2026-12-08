@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" width="240" height="52" role="img" aria-label="Windows용 받기">
+  <rect x="1" y="1" width="238" height="50" rx="25" fill="#201b44" stroke="#a78bfa" stroke-width="1.6"/>
+  <circle cx="34" cy="26" r="14" fill="#a78bfa"/>
+  <path d="M34 17.5 V30 M28.5 25 L34 30.5 L39.5 25 M27.5 34 H40.5" fill="none" stroke="#1a1433" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="136" y="32" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="17" font-weight="800" fill="#f5f3ff">Windows용 받기</text>
+</svg>
