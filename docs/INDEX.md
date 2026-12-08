@@ -9,7 +9,7 @@
 | 항목 | 현재 | 함께 볼 것 |
 |---|---|---|
 | 게임 고정본 | `cp24-r3` | `docs/CP24R3_VERIFICATION.md` |
-| 배포판 | `v0.3.1` | `release/v0.3.1/`, `tools/release/`, https://q-icecake.github.io/xetopia/ |
+| 배포판 | `v0.3.1` | `release/v0.3.1/`, `tools/release/`, https://fortis-lab.github.io/XETOPIA/ |
 | 영상 대본 | `docs/planning/XETOPIA_STORY_V6.json` | 2026-12-06 승인. V5·CP15 승인본은 읽기 전용 기준 |
 | 게임용 영상 | `game/media/film/s1/` | 음악표 `music.json` |
 | 소리 | `docs/design/15_SOUND_PLAN.md` | |

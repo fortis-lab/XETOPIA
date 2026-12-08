@@ -231,7 +231,7 @@ switch (command) {
   case 'notes':
     // 로컬 안내문의 상대 그림 주소를 GitHub 릴리스 본문에서 보이는 태그 주소로 바꿔 표준 출력한다.
     process.stdout.write(read(join(version, 'RELEASE_NOTES_KO.md')).replaceAll('](guide/',
-      `](https://raw.githubusercontent.com/Q-icecake/xetopia/${tag}/release/${tag}/guide/`));
+      `](https://raw.githubusercontent.com/fortis-lab/XETOPIA/${tag}/release/${tag}/guide/`));
     break;
   case 'zip':
     zipFolder(windows, archive);

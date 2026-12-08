@@ -6,13 +6,13 @@ v0.3.1은 v0.3.0을 고친 임시 최종판입니다.
 - 퀴즈를 맞히고 영상이 나올 때 상자와 보상 소리가 뚝 끊기던 문제를 고쳤어요. 이제 영상이 끝나고 맵으로 돌아오면 들려요.
 - 스도쿠 안내에서 “클릭해 보세요” 말풍선이 모서리 칸을 가리던 문제를 고쳤어요.
 
-# [▶ 웹에서 바로 하기](https://q-icecake.github.io/xetopia/)
+# [▶ 웹에서 바로 하기](https://fortis-lab.github.io/XETOPIA/)
 
 키보드와 마우스가 있는 컴퓨터에서 링크를 누르면 바로 시작합니다.
 
 ## Windows에서 하기
 
-1. **[Windows용 ZIP 받기](https://github.com/Q-icecake/xetopia/releases/download/v0.3.1/XETOPIA-v0.3.1-Windows.zip)**를 누르세요. 받은 파일을 마우스 오른쪽 버튼으로 눌러 **모두 압축 풀기**(또는 **압축 풀기…**)를 고른 뒤 **압축 풀기**를 누르세요.
+1. **[Windows용 ZIP 받기](https://github.com/fortis-lab/XETOPIA/releases/download/v0.3.1/XETOPIA-v0.3.1-Windows.zip)**를 누르세요. 받은 파일을 마우스 오른쪽 버튼으로 눌러 **모두 압축 풀기**(또는 **압축 풀기…**)를 고른 뒤 **압축 풀기**를 누르세요.
 2. 새로 열린 폴더에서 **XETOPIA 시작.exe**를 두 번 누르세요. **Windows의 PC 보호**가 뜨면 **추가 정보**를 눌러 파일 이름이 **XETOPIA 시작.exe**인지 확인한 뒤 **실행**을 누르세요.
 3. 인터넷 창(크롬·엣지 등)이 열리면 소리 크기를 맞추고 시작하기를 누르세요. 첫 거리가 나타나면 **D**를 눌러 오른쪽으로 걸어가세요. 끝낼 때는 게임과 함께 열린 **검은 창**을 닫으세요.
 

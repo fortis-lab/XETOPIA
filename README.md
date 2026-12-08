@@ -4,7 +4,7 @@
 
 꿈속 다섯 맵을 지나며 퍼즐을 풀고 그 답을 찾아가는, 고등학교 축제 부스용 수학 퍼즐 게임입니다.
 
-**[▶ 웹에서 바로 하기](https://q-icecake.github.io/xetopia/)** · **[Windows용 ZIP 받기 · 최신 배포판](https://github.com/Q-icecake/xetopia/releases/latest)** · [모든 배포판](https://github.com/Q-icecake/xetopia/releases)
+**[▶ 웹에서 바로 하기](https://fortis-lab.github.io/XETOPIA/)** · **[Windows용 ZIP 받기 · 최신 배포판](https://github.com/fortis-lab/XETOPIA/releases/latest)** · [모든 배포판](https://github.com/fortis-lab/XETOPIA/releases)
 
 현재 배포판은 **v0.3.1**(2026-12-07, 축제용 임시 최종판)입니다.
 
@@ -59,7 +59,7 @@
 
 ### 1. 웹에서 하기
 
-1. 크롬이나 엣지에서 **[q-icecake.github.io/xetopia](https://q-icecake.github.io/xetopia/)** 를 엽니다.
+1. 크롬이나 엣지에서 **[fortis-lab.github.io/XETOPIA](https://fortis-lab.github.io/XETOPIA/)** 를 엽니다.
 2. 첫 화면의 **소리 들어 보기**로 영상·음악·효과음 크기를 맞춥니다. 조용한 곳이면 **소리 없이 하기**를 누릅니다.
 3. **시작하기**를 누르고 A·D(또는 ←·→)로 걸어 갑니다.
 
@@ -69,7 +69,7 @@
 
 인터넷 없이 끝까지 할 수 있는 판입니다. 컴퓨터에 설치되는 것은 없고, 지울 때는 압축을 푼 폴더를 지우면 됩니다.
 
-1. **[최신 배포판](https://github.com/Q-icecake/xetopia/releases/latest)** 페이지 아래쪽 **Assets**에서 `XETOPIA-<판>-Windows.zip`을 받습니다.
+1. **[최신 배포판](https://github.com/fortis-lab/XETOPIA/releases/latest)** 페이지 아래쪽 **Assets**에서 `XETOPIA-<판>-Windows.zip`을 받습니다.
 2. 받은 ZIP을 오른쪽 버튼으로 누르고 **모두 압축 풀기** → **압축 풀기**를 누릅니다. ZIP 안에서 바로 실행하면 열리지 않으니 꼭 먼저 풉니다.
 3. 압축을 푼 폴더에서 **XETOPIA 시작.exe**를 두 번 누릅니다.
 4. **Windows의 PC 보호** 창이 뜨면 **추가 정보** → **실행**을 누릅니다. 이 프로그램에 코드 서명이 없어서 처음 한 번 나오는 안내입니다(영어 Windows에서는 More info → Run anyway).
@@ -89,13 +89,13 @@
 저장소에는 예전 고정본과 검수 증거까지 들어 있어서 전부 풀면 약 3GB입니다. 게임만 하려면 **`game` 폴더만** 받으세요. 이렇게 받으면 약 1.5GB이고, 이 상태로 게임·소리·영상이 모두 열리는 것을 확인했습니다.
 
 ~~~powershell
-git clone --depth 1 --filter=blob:none --sparse https://github.com/Q-icecake/xetopia.git
-cd xetopia
+git clone --depth 1 --filter=blob:none --sparse https://github.com/fortis-lab/XETOPIA.git
+cd XETOPIA
 git sparse-checkout set game
 node game/server.mjs
 ~~~
 
-저장소 전체가 필요하면 첫 줄 대신 `git clone --depth 1 https://github.com/Q-icecake/xetopia.git`으로 받고 `git sparse-checkout` 줄은 건너뜁니다. Git이 없으면 GitHub 화면의 **Code → Download ZIP**으로 전체를 받아 풀어도 됩니다. Windows에서는 저장소 폴더의 `START_XETOPIA.cmd`를 두 번 눌러도 같은 서버가 뜹니다.
+저장소 전체가 필요하면 첫 줄 대신 `git clone --depth 1 https://github.com/fortis-lab/XETOPIA.git`으로 받고 `git sparse-checkout` 줄은 건너뜁니다. Git이 없으면 GitHub 화면의 **Code → Download ZIP**으로 전체를 받아 풀어도 됩니다. Windows에서는 저장소 폴더의 `START_XETOPIA.cmd`를 두 번 눌러도 같은 서버가 뜹니다.
 
 서버가 뜨면 터미널에 주소 네 개가 나옵니다. **`Xetopia 전체 게임:`** 뒤의 주소(`http://127.0.0.1:5173/checkpoints/<고정본 ID>/`)를 인터넷 창에서 엽니다. 끝낼 때는 터미널에서 Ctrl+C를 누릅니다.
 
@@ -226,10 +226,10 @@ flowchart TD
 
 | 판 | 날짜 | 달라진 점 |
 |---|---|---|
-| [v0.3.1](https://github.com/Q-icecake/xetopia/releases/tag/v0.3.1) | 2026-12-07 | 시작 전 소리 확인 화면. 퀴즈 정답 뒤 영상 때문에 잘리던 상자·보상 소리를 영상이 끝난 뒤 들려줌. 스도쿠 안내 말풍선이 모서리 칸을 가리지 않게 고침 |
-| [v0.3.0](https://github.com/Q-icecake/xetopia/releases/tag/v0.3.0) | 2026-12-07 | 영상 25편을 새 이야기·새 그림(종이를 겹친 화풍)·새 소리로 교체. 영상 동안 맵 음악이 이어짐. 갸루 첫 퀴즈·아카리 안내를 다듬음 |
-| [v0.2.0](https://github.com/Q-icecake/xetopia/releases/tag/v0.2.0) | 2026-12-05 | 셀 그림 영상 25편을 게임에 넣음 |
-| [v0.1.0](https://github.com/Q-icecake/xetopia/releases/tag/v0.1.0) | 2026-12-04 | 초판. 다섯 맵·세 퍼즐·보스·엔딩과 무음 오프닝 |
+| [v0.3.1](https://github.com/fortis-lab/XETOPIA/releases/tag/v0.3.1) | 2026-12-07 | 시작 전 소리 확인 화면. 퀴즈 정답 뒤 영상 때문에 잘리던 상자·보상 소리를 영상이 끝난 뒤 들려줌. 스도쿠 안내 말풍선이 모서리 칸을 가리지 않게 고침 |
+| [v0.3.0](https://github.com/fortis-lab/XETOPIA/releases/tag/v0.3.0) | 2026-12-07 | 영상 25편을 새 이야기·새 그림(종이를 겹친 화풍)·새 소리로 교체. 영상 동안 맵 음악이 이어짐. 갸루 첫 퀴즈·아카리 안내를 다듬음 |
+| [v0.2.0](https://github.com/fortis-lab/XETOPIA/releases/tag/v0.2.0) | 2026-12-05 | 셀 그림 영상 25편을 게임에 넣음 |
+| [v0.1.0](https://github.com/fortis-lab/XETOPIA/releases/tag/v0.1.0) | 2026-12-04 | 초판. 다섯 맵·세 퍼즐·보스·엔딩과 무음 오프닝 |
 
 아직 확인하지 못한 것: 실제 부스 스피커로 들었을 때의 크기, 다른 PC, Safari와 휴대폰 브라우저.
 
