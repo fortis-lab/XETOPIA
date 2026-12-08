@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="960" height="536" role="img" aria-labelledby="t d">
+  <title id="t">사람은 판단을, AI는 나머지를</title>
+  <desc id="d">품질이 일등: 이야기 · 그림 · 소리 · 퍼즐의 손맛처럼 결과를 좌우하는 판단에 사람이 집중하고, 나머지는 AI에게 맡깁니다. 말로 길게 방향을 준다: 음성 입력으로 길게 말하면 AI가 뜻을 되짚어 요약하고 문서로 정리합니다. 나란히 놓고 고른다: 무엇을 바꿨고 어떤 느낌을 노렸는지 밝히고, 원래 · 이전 · 이번을 같은 지점에서 비교합니다. 직접 해 보고 들어 본다: AI의 검토는 승인이 아닙니다. 사람이 플레이하고 들어 본 뒤 정하며, 대본과 렌더도 따로 승인합니다. 문제는 알아서, 결정은 물어서: 확인된 문제는 AI가 고친 뒤 보고합니다. 커밋 · 규칙 변경 · 비용 · 예술적 결정은 승인 뒤에만 합니다. 결정은 말한 그대로: 결정은 원문 그대로, 취향은 ID를 붙여 한 곳에만 적습니다. 다음 세션도 같은 기준으로 일합니다.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#18142f"/><stop offset="1" stop-color="#0f0c22"/></linearGradient>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 3px; fill: #9a93cc; }
+      .h1 { font-size: 26px; font-weight: 800; fill: #f5f3ff; }
+      .ct { font-size: 18px; font-weight: 700; fill: #f7f5ff; }
+      .cs { font-size: 15px; fill: #cdc7ea; }
+      .sm { font-size: 13.5px; fill: #a59fd3; }
+      .mono { font-family: 'Cascadia Mono', Consolas, Menlo, monospace; }
+      .ico { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="535" rx="24" fill="url(#bg)" stroke="#2e2858"/>
+  <text class="eyebrow" x="40" y="46">HOW WE WORK</text>
+  <text class="h1" x="40" y="80">사람은 판단을, AI는 나머지를</text>
+  <rect x="40" y="106" width="282" height="191" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="60" y="104.5" width="40" height="3" rx="1.5" fill="#fbbf24"/>
+  <rect x="60" y="126" width="46" height="46" rx="13" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.4"/>
+  <g class="ico" color="#fcd34d" transform="translate(69.8 135.8) scale(1.1)"><path d="M12 3.4 L14.4 9.5 L20.9 9.9 L15.9 14.1 L17.5 20.4 L12 16.9 L6.5 20.4 L8.1 14.1 L3.1 9.9 L9.6 9.5z"/></g>
+  <text class="ct"><tspan x="120" y="155">품질이 일등</tspan></text>
+  <text class="cs"><tspan x="60" y="204">이야기 · 그림 · 소리 · 퍼즐의</tspan><tspan x="60" y="227">손맛처럼 결과를 좌우하는 판단에</tspan><tspan x="60" y="250">사람이 집중하고, 나머지는 AI에게</tspan><tspan x="60" y="273">맡깁니다.</tspan></text>
+  <rect x="339" y="106" width="282" height="191" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="359" y="104.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <rect x="359" y="126" width="46" height="46" rx="13" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.4"/>
+  <g class="ico" color="#c4b5fd" transform="translate(368.8 135.8) scale(1.1)"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></g>
+  <text class="ct"><tspan x="419" y="144">말로 길게 방향을</tspan><tspan x="419" y="167">준다</tspan></text>
+  <text class="cs"><tspan x="359" y="204">음성 입력으로 길게 말하면 AI가</tspan><tspan x="359" y="227">뜻을 되짚어 요약하고 문서로</tspan><tspan x="359" y="250">정리합니다.</tspan></text>
+  <rect x="638" y="106" width="282" height="191" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="658" y="104.5" width="40" height="3" rx="1.5" fill="#34d399"/>
+  <rect x="658" y="126" width="46" height="46" rx="13" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.4"/>
+  <g class="ico" color="#6ee7b7" transform="translate(667.8 135.8) scale(1.1)"><rect x="3" y="6" width="5" height="12" rx="1.2"/><rect x="9.5" y="6" width="5" height="12" rx="1.2"/><rect x="16" y="6" width="5" height="12" rx="1.2"/></g>
+  <text class="ct"><tspan x="718" y="155">나란히 놓고 고른다</tspan></text>
+  <text class="cs"><tspan x="658" y="204">무엇을 바꿨고 어떤 느낌을</tspan><tspan x="658" y="227">노렸는지 밝히고, 원래 · 이전 ·</tspan><tspan x="658" y="250">이번을 같은 지점에서 비교합니다.</tspan></text>
+  <rect x="40" y="313" width="282" height="191" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="60" y="311.5" width="40" height="3" rx="1.5" fill="#f472b6"/>
+  <rect x="60" y="333" width="46" height="46" rx="13" fill="#f472b6" fill-opacity="0.14" stroke="#f472b6" stroke-opacity="0.4"/>
+  <g class="ico" color="#f9a8d4" transform="translate(69.8 342.8) scale(1.1)"><path d="M4 16v-4a8 8 0 0 1 16 0v4"/><rect x="3" y="14" width="4.5" height="6.5" rx="1.5"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.5"/></g>
+  <text class="ct"><tspan x="120" y="351">직접 해 보고 들어</tspan><tspan x="120" y="374">본다</tspan></text>
+  <text class="cs"><tspan x="60" y="411">AI의 검토는 승인이 아닙니다.</tspan><tspan x="60" y="434">사람이 플레이하고 들어 본 뒤</tspan><tspan x="60" y="457">정하며, 대본과 렌더도 따로</tspan><tspan x="60" y="480">승인합니다.</tspan></text>
+  <rect x="339" y="313" width="282" height="191" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="359" y="311.5" width="40" height="3" rx="1.5" fill="#60a5fa"/>
+  <rect x="359" y="333" width="46" height="46" rx="13" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.4"/>
+  <g class="ico" color="#93c5fd" transform="translate(368.8 342.8) scale(1.1)"><path d="M12 3.2 19 6v5.2c0 4.4-3 7.9-7 9.6-4-1.7-7-5.2-7-9.6V6z"/><path d="m9 12 2.2 2.2 4-4.2"/></g>
+  <text class="ct"><tspan x="419" y="351">문제는 알아서,</tspan><tspan x="419" y="374">결정은 물어서</tspan></text>
+  <text class="cs"><tspan x="359" y="411">확인된 문제는 AI가 고친 뒤</tspan><tspan x="359" y="434">보고합니다. 커밋 · 규칙 변경 ·</tspan><tspan x="359" y="457">비용 · 예술적 결정은 승인 뒤에만</tspan><tspan x="359" y="480">합니다.</tspan></text>
+  <rect x="638" y="313" width="282" height="191" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="658" y="311.5" width="40" height="3" rx="1.5" fill="#fb7185"/>
+  <rect x="658" y="333" width="46" height="46" rx="13" fill="#fb7185" fill-opacity="0.14" stroke="#fb7185" stroke-opacity="0.4"/>
+  <g class="ico" color="#fda4af" transform="translate(667.8 342.8) scale(1.1)"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></g>
+  <text class="ct"><tspan x="718" y="362">결정은 말한 그대로</tspan></text>
+  <text class="cs"><tspan x="658" y="411">결정은 원문 그대로, 취향은 ID를</tspan><tspan x="658" y="434">붙여 한 곳에만 적습니다. 다음</tspan><tspan x="658" y="457">세션도 같은 기준으로 일합니다.</tspan></text>
+</svg>

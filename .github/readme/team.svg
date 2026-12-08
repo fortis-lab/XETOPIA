@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d">
+  <title id="t">XETOPIA를 만든 사람들</title>
+  <desc id="d">가나다순: 고승한, 박주성, 박초이, 이소예, 인성빈, 채유연, 천강희. AI 에이전트 Claude, Codex와 함께 만들었다.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#18142f"/><stop offset="1" stop-color="#0f0c22"/></linearGradient>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 3px; fill: #9a93cc; }
+      .h1 { font-size: 26px; font-weight: 800; fill: #f5f3ff; }
+      .ct { font-size: 18px; font-weight: 700; fill: #f7f5ff; }
+      .cs { font-size: 15px; fill: #cdc7ea; }
+      .sm { font-size: 13.5px; fill: #a59fd3; }
+      .mono { font-family: 'Cascadia Mono', Consolas, Menlo, monospace; }
+      .ico { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="299" rx="24" fill="url(#bg)" stroke="#2e2858"/>
+  <text class="eyebrow" x="40" y="46">TEAM</text>
+  <text class="h1" x="40" y="80">XETOPIA를 만든 사람들</text>
+  <text class="sm" x="920" y="80" text-anchor="end">가나다순</text>
+  <rect x="40" y="106" width="115" height="130" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <circle cx="97.5" cy="156" r="28" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="1.5"/><text x="97.5" y="164" text-anchor="middle" font-size="22" font-weight="800" fill="#fcd34d">고</text>
+  <text x="97.5" y="214" text-anchor="middle" font-size="18" font-weight="700" fill="#f7f5ff">고승한</text>
+  <rect x="167.5" y="106" width="115" height="130" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <circle cx="225" cy="156" r="28" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.7" stroke-width="1.5"/><text x="225" y="164" text-anchor="middle" font-size="22" font-weight="800" fill="#fda4af">박</text>
+  <text x="225" y="214" text-anchor="middle" font-size="18" font-weight="700" fill="#f7f5ff">박주성</text>
+  <rect x="295" y="106" width="115" height="130" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <circle cx="352.5" cy="156" r="28" fill="#f472b6" fill-opacity="0.16" stroke="#f472b6" stroke-opacity="0.7" stroke-width="1.5"/><text x="352.5" y="164" text-anchor="middle" font-size="22" font-weight="800" fill="#f9a8d4">박</text>
+  <text x="352.5" y="214" text-anchor="middle" font-size="18" font-weight="700" fill="#f7f5ff">박초이</text>
+  <rect x="422.5" y="106" width="115" height="130" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <circle cx="480" cy="156" r="28" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.7" stroke-width="1.5"/><text x="480" y="164" text-anchor="middle" font-size="22" font-weight="800" fill="#c4b5fd">이</text>
+  <text x="480" y="214" text-anchor="middle" font-size="18" font-weight="700" fill="#f7f5ff">이소예</text>
+  <rect x="550" y="106" width="115" height="130" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <circle cx="607.5" cy="156" r="28" fill="#60a5fa" fill-opacity="0.16" stroke="#60a5fa" stroke-opacity="0.7" stroke-width="1.5"/><text x="607.5" y="164" text-anchor="middle" font-size="22" font-weight="800" fill="#93c5fd">인</text>
+  <text x="607.5" y="214" text-anchor="middle" font-size="18" font-weight="700" fill="#f7f5ff">인성빈</text>
+  <rect x="677.5" y="106" width="115" height="130" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <circle cx="735" cy="156" r="28" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.5"/><text x="735" y="164" text-anchor="middle" font-size="22" font-weight="800" fill="#67e8f9">채</text>
+  <text x="735" y="214" text-anchor="middle" font-size="18" font-weight="700" fill="#f7f5ff">채유연</text>
+  <rect x="805" y="106" width="115" height="130" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <circle cx="862.5" cy="156" r="28" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.5"/><text x="862.5" y="164" text-anchor="middle" font-size="22" font-weight="800" fill="#6ee7b7">천</text>
+  <text x="862.5" y="214" text-anchor="middle" font-size="18" font-weight="700" fill="#f7f5ff">천강희</text>
+  <text class="sm" x="480" y="274" text-anchor="middle">AI 에이전트 Claude · Codex와 함께 만들었습니다</text>
+</svg>

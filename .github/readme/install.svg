@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" width="960" height="510" role="img" aria-labelledby="t d">
+  <title id="t">세 가지 방법 중 하나를 고르세요</title>
+  <desc id="d">웹에서 바로(설치 없음 · 가장 쉬움, 필요: 크롬 · 엣지, 인터넷): 1. ‘웹에서 바로 하기’ 버튼 누르기 2. 소리 들어 보기로 크기 맞추기 3. 시작하기 → A D 키로 걷기 진행은 저장되지 않습니다. 새로고침하면 첫 맵부터 다시 합니다. Windows용 받기(인터넷 없이 끝까지, 필요: 64비트 Windows, 약 350MB): 1. Releases에서 Windows ZIP 받기 2. 오른쪽 버튼 → 모두 압축 풀기 3. XETOPIA 시작.exe 두 번 누르기 PC 보호 창은 추가 정보 → 실행. 다 하면 검은 창을 닫습니다. 소스에서 실행(코드를 보거나 고칠 때, 필요: Node.js, Git, 약 1.5GB): 1. game 폴더만 받기 (아래 명령) 2. node game/server.mjs 3. ‘Xetopia 전체 게임’ 주소 열기 npm install도 빌드도 필요 없습니다.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#18142f"/><stop offset="1" stop-color="#0f0c22"/></linearGradient>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 3px; fill: #9a93cc; }
+      .h1 { font-size: 26px; font-weight: 800; fill: #f5f3ff; }
+      .ct { font-size: 18px; font-weight: 700; fill: #f7f5ff; }
+      .cs { font-size: 15px; fill: #cdc7ea; }
+      .sm { font-size: 13.5px; fill: #a59fd3; }
+      .mono { font-family: 'Cascadia Mono', Consolas, Menlo, monospace; }
+      .ico { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="509" rx="24" fill="url(#bg)" stroke="#2e2858"/>
+  <text class="eyebrow" x="40" y="46">HOW TO PLAY</text>
+  <text class="h1" x="40" y="80">세 가지 방법 중 하나를 고르세요</text>
+  <rect x="40" y="106" width="282" height="372" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="60" y="104.5" width="40" height="3" rx="1.5" fill="#fbbf24"/>
+  <rect x="60" y="126" width="46" height="46" rx="13" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.4"/>
+  <g class="ico" color="#fcd34d" transform="translate(69.8 135.8) scale(1.1)"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.8" ry="9"/><path d="M3 12h18"/></g>
+  <text class="ct" x="120" y="147">웹에서 바로</text>
+  <text x="120" y="169" font-size="13.5" font-weight="600" fill="#fcd34d">설치 없음 · 가장 쉬움</text>
+  <rect x="60" y="192" width="91.8" height="28" rx="14" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24" stroke-opacity="0.35"/><text x="105.9" y="211" text-anchor="middle" font-size="13.5" fill="#fcd34d">크롬 · 엣지</text>
+  <rect x="157.8" y="192" width="64.5" height="28" rx="14" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24" stroke-opacity="0.35"/><text x="190" y="211" text-anchor="middle" font-size="13.5" fill="#fcd34d">인터넷</text>
+  <path d="M60 240H302" stroke="#352e6a"/>
+  <circle cx="71" cy="269" r="11" fill="#fbbf24"/><text x="71" y="273.5" text-anchor="middle" font-size="13" font-weight="800" fill="#15122b">1</text>
+  <text font-size="15" fill="#f7f5ff"><tspan x="92" y="274">‘웹에서 바로 하기’ 버튼 누르기</tspan></text>
+  <circle cx="71" cy="305" r="11" fill="#fbbf24"/><text x="71" y="309.5" text-anchor="middle" font-size="13" font-weight="800" fill="#15122b">2</text>
+  <text font-size="15" fill="#f7f5ff"><tspan x="92" y="310">소리 들어 보기로 크기 맞추기</tspan></text>
+  <circle cx="71" cy="341" r="11" fill="#fbbf24"/><text x="71" y="345.5" text-anchor="middle" font-size="13" font-weight="800" fill="#15122b">3</text>
+  <text font-size="15" fill="#f7f5ff"><tspan x="92" y="346">시작하기 → A D 키로 걷기</tspan></text>
+  <path d="M60 408H302" stroke="#352e6a" stroke-dasharray="3 4"/>
+  <text class="sm"><tspan x="60" y="436">진행은 저장되지 않습니다.</tspan><tspan x="60" y="456">새로고침하면 첫 맵부터 다시 합니다.</tspan></text>
+  <rect x="339" y="106" width="282" height="372" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="359" y="104.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <rect x="359" y="126" width="46" height="46" rx="13" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.4"/>
+  <g class="ico" color="#c4b5fd" transform="translate(368.8 135.8) scale(1.1)"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></g>
+  <text class="ct" x="419" y="147">Windows용 받기</text>
+  <text x="419" y="169" font-size="13.5" font-weight="600" fill="#c4b5fd">인터넷 없이 끝까지</text>
+  <rect x="359" y="192" width="125.5" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity="0.35"/><text x="421.8" y="211" text-anchor="middle" font-size="13.5" fill="#c4b5fd">64비트 Windows</text>
+  <rect x="490.5" y="192" width="83.7" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity="0.35"/><text x="532.4" y="211" text-anchor="middle" font-size="13.5" fill="#c4b5fd">약 350MB</text>
+  <path d="M359 240H601" stroke="#352e6a"/>
+  <circle cx="370" cy="269" r="11" fill="#a78bfa"/><text x="370" y="273.5" text-anchor="middle" font-size="13" font-weight="800" fill="#15122b">1</text>
+  <text font-size="15" fill="#f7f5ff"><tspan x="391" y="274">Releases에서 Windows ZIP</tspan><tspan x="391" y="296">받기</tspan></text>
+  <circle cx="370" cy="327" r="11" fill="#a78bfa"/><text x="370" y="331.5" text-anchor="middle" font-size="13" font-weight="800" fill="#15122b">2</text>
+  <text font-size="15" fill="#f7f5ff"><tspan x="391" y="332">오른쪽 버튼 → 모두 압축 풀기</tspan></text>
+  <circle cx="370" cy="363" r="11" fill="#a78bfa"/><text x="370" y="367.5" text-anchor="middle" font-size="13" font-weight="800" fill="#15122b">3</text>
+  <text font-size="15" fill="#f7f5ff"><tspan x="391" y="368">XETOPIA 시작.exe 두 번</tspan><tspan x="391" y="390">누르기</tspan></text>
+  <path d="M359 408H601" stroke="#352e6a" stroke-dasharray="3 4"/>
+  <text class="sm"><tspan x="359" y="436">PC 보호 창은 추가 정보 → 실행. 다</tspan><tspan x="359" y="456">하면 검은 창을 닫습니다.</tspan></text>
+  <rect x="638" y="106" width="282" height="372" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="658" y="104.5" width="40" height="3" rx="1.5" fill="#34d399"/>
+  <rect x="658" y="126" width="46" height="46" rx="13" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.4"/>
+  <g class="ico" color="#6ee7b7" transform="translate(667.8 135.8) scale(1.1)"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14"/></g>
+  <text class="ct" x="718" y="147">소스에서 실행</text>
+  <text x="718" y="169" font-size="13.5" font-weight="600" fill="#6ee7b7">코드를 보거나 고칠 때</text>
+  <rect x="658" y="192" width="76.1" height="28" rx="14" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.35"/><text x="696.1" y="211" text-anchor="middle" font-size="13.5" fill="#6ee7b7">Node.js</text>
+  <rect x="740.1" y="192" width="48.3" height="28" rx="14" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.35"/><text x="764.3" y="211" text-anchor="middle" font-size="13.5" fill="#6ee7b7">Git</text>
+  <rect x="794.4" y="192" width="81" height="28" rx="14" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.35"/><text x="834.9" y="211" text-anchor="middle" font-size="13.5" fill="#6ee7b7">약 1.5GB</text>
+  <path d="M658 240H900" stroke="#352e6a"/>
+  <circle cx="669" cy="269" r="11" fill="#34d399"/><text x="669" y="273.5" text-anchor="middle" font-size="13" font-weight="800" fill="#15122b">1</text>
+  <text font-size="15" fill="#f7f5ff"><tspan x="690" y="274">game 폴더만 받기 (아래 명령)</tspan></text>
+  <circle cx="669" cy="305" r="11" fill="#34d399"/><text x="669" y="309.5" text-anchor="middle" font-size="13" font-weight="800" fill="#15122b">2</text>
+  <text class="mono" x="690" y="310" font-size="14.5" fill="#f7f5ff">node game/server.mjs</text>
+  <circle cx="669" cy="341" r="11" fill="#34d399"/><text x="669" y="345.5" text-anchor="middle" font-size="13" font-weight="800" fill="#15122b">3</text>
+  <text font-size="15" fill="#f7f5ff"><tspan x="690" y="346">‘Xetopia 전체 게임’ 주소 열기</tspan></text>
+  <path d="M658 408H900" stroke="#352e6a" stroke-dasharray="3 4"/>
+  <text class="sm"><tspan x="658" y="436">npm install도 빌드도 필요 없습니다.</tspan></text>
+</svg>

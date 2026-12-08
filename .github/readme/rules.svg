@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 505" width="960" height="505" role="img" aria-labelledby="t d">
+  <title id="t">설계에서 지킨 여덟 가지</title>
+  <desc id="d">1. 실행 창구는 한 곳: Codex에 일을 보내는 곳은 Master Claude 하나뿐입니다. 2. 승인 범위는 해시로: 승인 원문 · 쓸 파일 · 모델을 해시로 묶고, 바뀌면 다시 승인받습니다. 3. 실행 전 13가지 검사: 앞선 작업, 동시 실행, 보호 파일, 모델, Git 상태, 비밀값까지 봅니다. 4. 한 번에 하나: 겹치는 작업은 동시에 돌리지 않고, 파일마다 담당은 하나입니다. 5. 증거로 검수: ‘다 했다’는 말 대신 테스트 · 화면 · 측정값을 직접 봅니다. 6. 모델은 작업마다: 모델과 추론 강도를 기본값에 맡기지 않고 작업마다 적습니다. 7. 문서도 검사: ‘현재’는 한 곳에만 적고, 크기 · 경로 · 낡은 표시를 검사합니다. 8. 실수는 규칙으로: 기록 → 규칙 → 적용 → 검증으로 남겨 같은 실수를 막습니다.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#18142f"/><stop offset="1" stop-color="#0f0c22"/></linearGradient>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 3px; fill: #9a93cc; }
+      .h1 { font-size: 26px; font-weight: 800; fill: #f5f3ff; }
+      .ct { font-size: 18px; font-weight: 700; fill: #f7f5ff; }
+      .cs { font-size: 15px; fill: #cdc7ea; }
+      .sm { font-size: 13.5px; fill: #a59fd3; }
+      .mono { font-family: 'Cascadia Mono', Consolas, Menlo, monospace; }
+      .ico { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="504" rx="24" fill="url(#bg)" stroke="#2e2858"/>
+  <text class="eyebrow" x="40" y="46">DESIGN RULES</text>
+  <text class="h1" x="40" y="80">설계에서 지킨 여덟 가지</text>
+  <rect x="40" y="106" width="209" height="187" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="60" y="104.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <text x="58" y="148" font-size="24" font-weight="800" fill="#c4b5fd" fill-opacity="0.9">01</text>
+  <text x="58" y="180" font-size="17" font-weight="700" fill="#f7f5ff">실행 창구는 한 곳</text>
+  <text font-size="14.5" fill="#cdc7ea"><tspan x="58" y="208">Codex에 일을 보내는 곳은</tspan><tspan x="58" y="229">Master Claude</tspan><tspan x="58" y="250">하나뿐입니다.</tspan></text>
+  <rect x="263.7" y="106" width="209" height="187" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="283.7" y="104.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <text x="281.7" y="148" font-size="24" font-weight="800" fill="#c4b5fd" fill-opacity="0.9">02</text>
+  <text x="281.7" y="180" font-size="17" font-weight="700" fill="#f7f5ff">승인 범위는 해시로</text>
+  <text font-size="14.5" fill="#cdc7ea"><tspan x="281.7" y="208">승인 원문 · 쓸 파일 ·</tspan><tspan x="281.7" y="229">모델을 해시로 묶고,</tspan><tspan x="281.7" y="250">바뀌면 다시</tspan><tspan x="281.7" y="271">승인받습니다.</tspan></text>
+  <rect x="487.3" y="106" width="209" height="187" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="507.3" y="104.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <text x="505.3" y="148" font-size="24" font-weight="800" fill="#c4b5fd" fill-opacity="0.9">03</text>
+  <text x="505.3" y="180" font-size="17" font-weight="700" fill="#f7f5ff">실행 전 13가지 검사</text>
+  <text font-size="14.5" fill="#cdc7ea"><tspan x="505.3" y="208">앞선 작업, 동시 실행,</tspan><tspan x="505.3" y="229">보호 파일, 모델, Git</tspan><tspan x="505.3" y="250">상태, 비밀값까지 봅니다.</tspan></text>
+  <rect x="711" y="106" width="209" height="187" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="731" y="104.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <text x="729" y="148" font-size="24" font-weight="800" fill="#c4b5fd" fill-opacity="0.9">04</text>
+  <text x="729" y="180" font-size="17" font-weight="700" fill="#f7f5ff">한 번에 하나</text>
+  <text font-size="14.5" fill="#cdc7ea"><tspan x="729" y="208">겹치는 작업은 동시에</tspan><tspan x="729" y="229">돌리지 않고, 파일마다</tspan><tspan x="729" y="250">담당은 하나입니다.</tspan></text>
+  <rect x="40" y="307" width="209" height="166" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="60" y="305.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <text x="58" y="349" font-size="24" font-weight="800" fill="#c4b5fd" fill-opacity="0.9">05</text>
+  <text x="58" y="381" font-size="17" font-weight="700" fill="#f7f5ff">증거로 검수</text>
+  <text font-size="14.5" fill="#cdc7ea"><tspan x="58" y="409">‘다 했다’는 말 대신</tspan><tspan x="58" y="430">테스트 · 화면 · 측정값을</tspan><tspan x="58" y="451">직접 봅니다.</tspan></text>
+  <rect x="263.7" y="307" width="209" height="166" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="283.7" y="305.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <text x="281.7" y="349" font-size="24" font-weight="800" fill="#c4b5fd" fill-opacity="0.9">06</text>
+  <text x="281.7" y="381" font-size="17" font-weight="700" fill="#f7f5ff">모델은 작업마다</text>
+  <text font-size="14.5" fill="#cdc7ea"><tspan x="281.7" y="409">모델과 추론 강도를</tspan><tspan x="281.7" y="430">기본값에 맡기지 않고</tspan><tspan x="281.7" y="451">작업마다 적습니다.</tspan></text>
+  <rect x="487.3" y="307" width="209" height="166" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="507.3" y="305.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <text x="505.3" y="349" font-size="24" font-weight="800" fill="#c4b5fd" fill-opacity="0.9">07</text>
+  <text x="505.3" y="381" font-size="17" font-weight="700" fill="#f7f5ff">문서도 검사</text>
+  <text font-size="14.5" fill="#cdc7ea"><tspan x="505.3" y="409">‘현재’는 한 곳에만 적고,</tspan><tspan x="505.3" y="430">크기 · 경로 · 낡은 표시를</tspan><tspan x="505.3" y="451">검사합니다.</tspan></text>
+  <rect x="711" y="307" width="209" height="166" rx="16" fill="#211c47" stroke="#352e6a"/>
+  <rect x="731" y="305.5" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+  <text x="729" y="349" font-size="24" font-weight="800" fill="#c4b5fd" fill-opacity="0.9">08</text>
+  <text x="729" y="381" font-size="17" font-weight="700" fill="#f7f5ff">실수는 규칙으로</text>
+  <text font-size="14.5" fill="#cdc7ea"><tspan x="729" y="409">기록 → 규칙 → 적용 →</tspan><tspan x="729" y="430">검증으로 남겨 같은</tspan><tspan x="729" y="451">실수를 막습니다.</tspan></text>
+</svg>

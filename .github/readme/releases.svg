@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 292" width="960" height="292" role="img" aria-labelledby="t d">
+  <title id="t">네 번의 배포</title>
+  <desc id="d">v0.1.0(2026-12-04): 초판. 다섯 맵 · 세 퍼즐 · 보스 · 엔딩과 무음 오프닝 v0.2.0(2026-12-05): 셀 그림 영상 25편을 게임에 넣음 v0.3.0(2026-12-07): 영상 25편을 새 이야기 · 종이 화풍 · 새 소리로 바꿈. 영상 중에도 맵 음악 v0.3.1(2026-12-07 · 최신): 시작 전 소리 확인 화면, 보상 소리를 영상 뒤로, 스도쿠 안내 말풍선 수정</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#18142f"/><stop offset="1" stop-color="#0f0c22"/></linearGradient>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 3px; fill: #9a93cc; }
+      .h1 { font-size: 26px; font-weight: 800; fill: #f5f3ff; }
+      .ct { font-size: 18px; font-weight: 700; fill: #f7f5ff; }
+      .cs { font-size: 15px; fill: #cdc7ea; }
+      .sm { font-size: 13.5px; fill: #a59fd3; }
+      .mono { font-family: 'Cascadia Mono', Consolas, Menlo, monospace; }
+      .ico { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="291" rx="24" fill="url(#bg)" stroke="#2e2858"/>
+  <text class="eyebrow" x="40" y="46">RELEASES</text>
+  <text class="h1" x="40" y="80">네 번의 배포</text>
+  <path d="M70 178H890" stroke="#3a3370" stroke-width="2"/><path d="M590 178H810" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="150" y="128" text-anchor="middle" font-size="21" font-weight="800" fill="#f5f3ff">v0.1.0</text>
+  <text x="150" y="151" text-anchor="middle" font-size="13.5" fill="#a59fd3">2026-12-04</text>
+  <circle cx="150" cy="178" r="8" fill="#141029" stroke="#a78bfa" stroke-width="2.5"/>
+  <text text-anchor="middle" font-size="14.5" fill="#cdc7ea"><tspan x="150" y="214">초판. 다섯 맵 · 세 퍼즐 ·</tspan><tspan x="150" y="235">보스 · 엔딩과 무음 오프닝</tspan></text>
+  <text x="370" y="128" text-anchor="middle" font-size="21" font-weight="800" fill="#f5f3ff">v0.2.0</text>
+  <text x="370" y="151" text-anchor="middle" font-size="13.5" fill="#a59fd3">2026-12-05</text>
+  <circle cx="370" cy="178" r="8" fill="#141029" stroke="#a78bfa" stroke-width="2.5"/>
+  <text text-anchor="middle" font-size="14.5" fill="#cdc7ea"><tspan x="370" y="214">셀 그림 영상 25편을 게임에</tspan><tspan x="370" y="235">넣음</tspan></text>
+  <text x="590" y="128" text-anchor="middle" font-size="21" font-weight="800" fill="#f5f3ff">v0.3.0</text>
+  <text x="590" y="151" text-anchor="middle" font-size="13.5" fill="#a59fd3">2026-12-07</text>
+  <circle cx="590" cy="178" r="8" fill="#141029" stroke="#a78bfa" stroke-width="2.5"/>
+  <text text-anchor="middle" font-size="14.5" fill="#cdc7ea"><tspan x="590" y="214">영상 25편을 새 이야기 · 종이</tspan><tspan x="590" y="235">화풍 · 새 소리로 바꿈. 영상</tspan><tspan x="590" y="256">중에도 맵 음악</tspan></text>
+  <text x="810" y="128" text-anchor="middle" font-size="21" font-weight="800" fill="#fcd34d">v0.3.1</text>
+  <text x="810" y="151" text-anchor="middle" font-size="13.5" fill="#fcd34d">2026-12-07 · 최신</text>
+  <circle cx="810" cy="178" r="15" fill="#fbbf24" fill-opacity="0.2"/><circle cx="810" cy="178" r="8.5" fill="#fbbf24"/>
+  <text text-anchor="middle" font-size="14.5" fill="#cdc7ea"><tspan x="810" y="214">시작 전 소리 확인 화면, 보상</tspan><tspan x="810" y="235">소리를 영상 뒤로, 스도쿠</tspan><tspan x="810" y="256">안내 말풍선 수정</tspan></text>
+</svg>

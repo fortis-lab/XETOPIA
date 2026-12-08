@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 870" width="960" height="870" role="img" aria-labelledby="t d">
   <title id="t">AI 에이전트 설계: 한 작업이 흘러가는 길</title>
-  <desc id="d">제작자, Master Claude, Codex 세 줄 사이를 여덟 단계가 오간다. 1 방향 말하기, 2 명세와 승인, 3 실행 전 검사, 4 구현 · 렌더 · 측정, 5 보고서 · 증거, 6 검수, 7 직접 확인, 8 배포. 직접 확인에서 고칠 점이 있으면 다시 명세로 돌아간다.</desc>
+  <desc id="d">제작팀, Master Claude, Codex 세 줄 사이를 여덟 단계가 오간다. 1 방향 말하기, 2 명세와 승인, 3 실행 전 검사, 4 구현 · 렌더 · 측정, 5 보고서 · 증거, 6 검수, 7 직접 확인, 8 배포. 직접 확인에서 고칠 점이 있으면 다시 명세로 돌아간다.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#18142f"/><stop offset="1" stop-color="#0f0c22"/></linearGradient>
     <marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9a93cc"/></marker>
@@ -25,7 +25,7 @@
   <rect x="38" y="98" width="284" height="698" rx="20" fill="#fbbf24" fill-opacity="0.05"/>
   <rect x="48" y="106" width="264" height="62" rx="15" fill="#251f4c"/>
   <rect x="48" y="106" width="264" height="4" rx="2" fill="#fbbf24"/>
-  <text class="hname" x="180" y="136" text-anchor="middle" fill="#fcd34d">제작자 · 사람</text>
+  <text class="hname" x="180" y="136" text-anchor="middle" fill="#fcd34d">제작팀 · 사람</text>
   <text class="hrole" x="180" y="157" text-anchor="middle">방향 · 결정 · 직접 확인</text>
   <rect x="338" y="98" width="284" height="698" rx="20" fill="#a78bfa" fill-opacity="0.07"/>
   <rect x="348" y="106" width="264" height="62" rx="15" fill="#251f4c"/>
