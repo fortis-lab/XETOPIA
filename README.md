@@ -89,19 +89,19 @@
 
 <table>
 <tr>
-<th width="33%">🌐 웹</th>
-<th width="33%">🪟 Windows</th>
-<th width="33%">🛠️ 소스</th>
+<th>🌐 웹</th>
+<th>🪟 Windows</th>
+<th>🛠️ 소스</th>
 </tr>
 <tr>
-<td valign="top">설치 없음<br>크롬·엣지, 키보드와 마우스<br>하는 동안 인터넷 필요</td>
-<td valign="top">압축만 풀기, 오프라인<br>64비트 Windows<br>빈 공간 약 350MB</td>
+<td valign="top">설치 없음<br>크롬·엣지에서 바로<br>하는 동안 인터넷 필요</td>
+<td valign="top">압축만 풀면 끝<br>64비트, 인터넷 없이<br>빈 공간 약 350MB</td>
 <td valign="top">Node.js와 Git<br>코드를 보거나 고칠 때<br>빈 공간 2.2GB 이내</td>
 </tr>
 <tr>
-<td align="center"><a href="#1-웹에서-하기"><b>1. 웹에서 하기 ↓</b></a></td>
-<td align="center"><a href="#2-windows에서-받아서-하기"><b>2. Windows에서 받아서 하기 ↓</b></a></td>
-<td align="center"><a href="#3-소스에서-실행하기"><b>3. 소스에서 실행하기 ↓</b></a></td>
+<td align="center"><a href="#1-웹에서-하기"><b>방법 1 ↓</b></a></td>
+<td align="center"><a href="#2-windows에서-받아서-하기"><b>방법 2 ↓</b></a></td>
+<td align="center"><a href="#3-소스에서-실행하기"><b>방법 3 ↓</b></a></td>
 </tr>
 </table>
 
